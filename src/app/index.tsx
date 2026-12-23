@@ -106,23 +106,11 @@ export default function HomeScreen() {
         <ThemedText type="code" style={styles.code}>
         - (Quran, 2:45)
         </ThemedText>
-        <ThemedText type="code" style={styles.code}>
-          How should we count?
-        </ThemedText>
 
-        <Button onPress={showDatepicker} title="Select reversion date" />
-        <Button title="I know my count" onPress={showSalahCount}/>
-        <Text>selected: {date.toLocaleString()}</Text>
-        {show && (
-          <DateTimePicker
-          testID="dateTimePicker"
-          value={date}
-          mode={mode}
-          is24Hour={true}
-          onValueChange={(event, selectedDate) => setDate(selectedDate)}
-          onDismiss={() => setShow(false)}
-          />
-        )}
+
+        <Button title="continue" onPress={showSalahCount}/>
+
+
 
         {showSalahCountInput && (
           <Text>salahcountinput goes here</Text>
